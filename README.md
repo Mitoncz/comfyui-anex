@@ -1,3 +1,5 @@
+**This repository has moved to [anex-sh/comfyui-anex](https://github.com/anex-sh/comfyui-anex).** This copy is no longer updated.
+
 # anex.sh video for ComfyUI
 
 Nodes that make video with sound on [anex.sh](https://anex.sh) from inside
